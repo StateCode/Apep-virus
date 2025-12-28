@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚠️ SECURITY ALERT - Malware Analysis</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="prism/prism.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="scanlines"></div>
+    <div class="glitch" data-text="WARNING">WARNING</div>
+    
+    <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ru">RU</button>
+    </div>
+    
+    <div class="container">
+        <header class="header">
+            <h1 class="title glitch-text" data-i18n="title" data-text="⚠️ SECURITY BREACH DETECTED">
+                ⚠️ SECURITY BREACH DETECTED
+            </h1>
+            <div class="terminal-prompt">
+                <span class="prompt">root@malware-analysis:~$</span>
+                <span class="command typing" data-i18n="command">system_scan --detect=apep_malware</span>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="warning-card">
+                <div class="warning-header">
+                    <i class="fas fa-skull-crossbones"></i>
+                    <h2 data-i18n="alert_title">CRITICAL SECURITY ALERT</h2>
+                    <i class="fas fa-virus"></i>
+                </div>
+                
+                <div class="warning-body">
+                    <p class="alert-text">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <strong data-i18n="advise">I strongly advise you to stop using Apep immediately.</strong>
+                    </p>
+                    
+                    <p class="evidence-text" data-i18n="evidence">
+                        Publicly available evidence shows that this software contains 
+                        <span class="highlight malicious">MALWARE COMPONENTS</span>, including 
+                        <span class="highlight">credential-stealing functionality</span> and 
+                        <span class="highlight">network backdoor behavior</span>.
+                    </p>
+                    
+                    <div class="source-link">
+                        <i class="fas fa-link"></i>
+                        <span data-i18n="source_analysis">SOURCE ANALYSIS:</span>
+                        <a href="pages/full_gist.html" class="gist-btn">
+                            <i class="fab fa-github"></i>
+                            <span data-i18n="view_gist">VIEW FULL GIST SOURCE</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="malware-logic">
+                    <h3><i class="fas fa-code"></i> MALWARE LOGIC ANALYSIS:</h3>
+                    <p class="logic-desc">
+                        The code includes logic consistent with:
+                    </p>
+                    
+                    <div class="logic-list">
+                        <div class="logic-item">
+                            <span class="logic-number">01</span>
+                            <span class="logic-text">
+                                <i class="fas fa-key"></i>
+                                Stealing browser passwords and saved credentials
+                            </span>
+                            <span class="logic-severity critical">CRITICAL</span>
+                        </div>
+                        
+                        <div class="logic-item">
+                            <span class="logic-number">02</span>
+                            <span class="logic-text">
+                                <i class="fas fa-network-wired"></i>
+                                Unauthorized network connections to remote servers
+                            </span>
+                            <span class="logic-severity high">HIGH</span>
+                        </div>
+                        
+                        <div class="logic-item">
+                            <span class="logic-number">03</span>
+                            <span class="logic-text">
+                                <i class="fab fa-discord"></i>
+                                Discord-related data extraction and token theft
+                            </span>
+                            <span class="logic-severity high">HIGH</span>
+                        </div>
+                        
+                        <div class="logic-item">
+                            <span class="logic-number">04</span>
+                            <span class="logic-text">
+                                <i class="fas fa-file-export"></i>
+                                Data exfiltration to command & control servers
+                            </span>
+                            <span class="logic-severity critical">CRITICAL</span>
+                        </div>
+                        
+                        <div class="logic-item">
+                            <span class="logic-number">05</span>
+                            <span class="logic-text">
+                                <i class="fas fa-user-secret"></i>
+                                Persistence mechanisms and stealth installation
+                            </span>
+                            <span class="logic-severity medium">MEDIUM</span>
+                        </div>
+                        
+                        <div class="logic-item">
+                            <span class="logic-number">06</span>
+                            <span class="logic-text">
+                                <i class="fas fa-fingerprint"></i>
+                                System fingerprinting and reconnaissance
+                            </span>
+                            <span class="logic-severity medium">MEDIUM</span>
+                        </div>
+                        
+                        <div class="logic-item">
+                            <span class="logic-number">07</span>
+                            <span class="logic-text">
+                                <i class="fas fa-database"></i>
+                                Data aggregation and structured collection
+                            </span>
+                            <span class="logic-severity high">HIGH</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="malware-features">
+                    <h3><i class="fas fa-search"></i> <span data-i18n="features_title">MALWARE CAPABILITIES:</span></h3>
+                    <div class="features-grid">
+                        <div class="feature">
+                            <i class="fas fa-globe"></i>
+                            <h4 data-i18n="feature1_title">Multi-Browser Targeting</h4>
+                            <p data-i18n="feature1_desc">Targets Chrome, Firefox, Edge, Opera, Brave etc.</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-lock"></i>
+                            <h4 data-i18n="feature2_title">Credential Harvesting</h4>
+                            <p data-i18n="feature2_desc">Extracts saved passwords and autofill data</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-cookie"></i>
+                            <h4 data-i18n="feature3_title">Session Hijacking</h4>
+                            <p data-i18n="feature3_desc">Steals cookies and active sessions</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="action-section">
+                    <h3><i class="fas fa-terminal"></i> <span data-i18n="code_analysis_title">MALWARE SOURCE CODE ANALYSIS:</span></h3>
+                    <p class="action-text" data-i18n="code_analysis_desc">Select code section to analyze:</p>
+                    
+                    <div class="code-buttons">
+                        <a href="pages/code1.html" class="code-btn">
+                            <span class="btn-number">01</span>
+                            <span class="btn-text" data-i18n="btn_code1">Browser Data Access</span>
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
+                        
+                        <a href="pages/code2.html" class="code-btn">
+                            <span class="btn-number">02</span>
+                            <span class="btn-text" data-i18n="btn_code2">Password Extraction</span>
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
+                        
+                        <a href="pages/code3.html" class="code-btn">
+                            <span class="btn-number">03</span>
+                            <span class="btn-text" data-i18n="btn_code3">Multi-Browser Targeting</span>
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
+                        
+                        <a href="pages/code4.html" class="code-btn">
+                            <span class="btn-number">04</span>
+                            <span class="btn-text" data-i18n="btn_code4">Data Collection & Exfiltration</span>
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="remediation">
+                    <h3><i class="fas fa-first-aid"></i> <span data-i18n="remediation_title">IMMEDIATE REMEDIATION:</span></h3>
+                    <ul class="steps">
+                        <li><i class="fas fa-trash"></i> <span data-i18n="remediation1">Remove Apep software immediately</span></li>
+                        <li><i class="fas fa-key"></i> <span data-i18n="remediation2">Change ALL passwords (email, banking, social media)</span></li>
+                        <li><i class="fas fa-shield-alt"></i> <span data-i18n="remediation3">Run full antivirus scan with updated definitions</span></li>
+                        <li><i class="fas fa-history"></i> <span data-i18n="remediation4">Clear browser cookies and saved passwords</span></li>
+                        <li><i class="fas fa-bell"></i> <span data-i18n="remediation5">Enable two-factor authentication on all accounts</span></li>
+                        <li><i class="fas fa-clipboard-list"></i> <span data-i18n="remediation6">Monitor accounts for suspicious activity</span></li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+        
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <i class="fas fa-exclamation-circle"></i>
+                    <span data-i18n="footer_warning">THIS IS A SECURITY RESEARCH SITE - EDUCATIONAL PURPOSES ONLY</span>
+                    <a href="pages/gh_references.html" class="footer-btn">
+                        <i class="fas fa-external-link-alt"></i>
+                        <span data-i18n="footer_btn">GITHUB REFERENCES</span>
+                    </a>
+                </div>
+                <div class="hacker-text">
+                    <span class="hacker-line" data-i18n="hacker1">[ SYSTEM COMPROMISE DETECTED ]</span>
+                    <span class="hacker-line" data-i18n="hacker2">[ MALWARE_ACTIVE: TRUE ]</span>
+                    <span class="hacker-line" data-i18n="hacker3">[ THREAT_LEVEL: CRITICAL ]</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+    
+    <div class="matrix-effect"></div>
+    
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+    <script src="prism/prism.js"></script>
+</body>
+</html>
